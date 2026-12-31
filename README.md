@@ -35,6 +35,6 @@ Visual Studio 2022, CMake 3.24 and the CUDA toolkit 12.8 are needed. CMake fetch
 
 ## Thanks
 
-- The original videos and the idea: Olivier St-Laurent
+- The original videos and the idea: Olivier St-Laurent [1](https://youtu.be/xIOm2qzDXF4) [2](https://youtu.be/c2u4i48IZtM) [3](https://youtu.be/ZLHdlUfbmtU) [4](https://youtu.be/TfgfojWqZpM) [5](https://youtu.be/8AB-Yu6yB_w) [6](https://youtu.be/pRxf0iEnzio) [7](https://youtu.be/XVcPt_oaKs4) [8](https://youtu.be/ykfKtcux1r0) [9](https://youtu.be/QNW56yUrcsA)
 - [Jolt Physics](https://github.com/jrouwe/JoltPhysics), [NVIDIA OptiX](https://developer.nvidia.com/rtx/ray-tracing/optix)
 - Scenes: Intel Sponza and Jungle Ruins, scanned rocks. Credits are in the `palace` folder of the download.
