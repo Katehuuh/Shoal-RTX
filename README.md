@@ -2,9 +2,9 @@
 
 Real-time physics and ray tracing in one C++ demo for Windows: sand, waves, foam, glass, cloth, fire, falling trees, marbles and thousands of ragdolls.
 
-[![Side by side: original videos on the left, Shoal RTX on the right](media/side-by-side.jpg)](https://github.com/Katehuuh/Shoal-RTX/raw/main/media/side-by-side.mp4)
+[![Side by side: original videos on the left, Shoal RTX on the right](media/side-by-side.jpg)](https://katehuuh.github.io/Shoal-RTX/)
 
-Left: the original engine videos. Right: Shoal RTX. The picture opens the video: 1920 x 1080, 92 seconds, with sound.
+Left: the original engine videos. Right: Shoal RTX. Click to play: 1920 x 1080, 92 seconds, with sound.
 
 ## Download
 
